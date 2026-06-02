@@ -14,11 +14,11 @@ const getPhotoOfUserService = async (id) => {
       },
       photoList,
     };
-    console.log("🚀 ~ getPhotoOfUserService ~ result:", result);
+    console.log(result);
 
     return result;
   } catch (error) {
-    console.log("🚀 ~ getPhotoOfUserService ~ error:", error);
+    console.log(error);
     throw error;
   }
 };
@@ -36,11 +36,11 @@ const addNewPhotoService = async (currentUser, data) => {
     };
 
     const newPhoto = await Photo.create(photo);
-    console.log("🚀 ~ addNewPhotoService ~ newPhoto:", newPhoto);
+    console.log(newPhoto);
 
     return newPhoto;
   } catch (error) {
-    console.log("🚀 ~ addNewPhotoService ~ error:", error);
+    console.log(error);
     throw error;
   }
 };
